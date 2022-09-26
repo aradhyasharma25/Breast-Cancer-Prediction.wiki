@@ -1,6 +1,7 @@
 Welcome to the Breast-Cancer-Prediction wiki!
 
 Problem Statement - To predict the type of Cancer (Benign or Malignant). Data - Kaggle dataset of women from Wisconsin. 
+
 Approach -
 1. Exploratory Data Analysis 
 Conclusions:
@@ -13,4 +14,5 @@ Conclusions:
 2. Pre-Processing - Performed feature scaling and separated training and testing datasets.
 3. Feature Selection - Performed PCA to reduce the dimensionality of the data.
 4. Model Training - Applied Logistic Regression and Random Forest models on the dataset. On comparing based on Precision and F1-score metrics, Logistic regression was found to be the right model for the dataset.
-5. Impact - Learned the application of visualization techniques, feature selection, logistic regression, and Random forest. Built a model which can predict the type of cancer with accuracy.
+
+Impact - Learned the application of visualization techniques, feature selection, logistic regression, and Random forest. Built a model which can predict the type of cancer with accuracy.
